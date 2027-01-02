@@ -1,72 +1,7 @@
-{
-  "version": 1,
-  "servers": [
-    {
-      "id": "ssh-01",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗧𝗛⧽⡷🇰🇭01",
-      "kind": "ssh",
-      "host": "kindssh1.kind-vpn.com",
-      "port": 80,
-      "username": "ytyt",
-      "password": "1289",
-      "proxy": "khmetfonehk.duckdns.org:80",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    },
-    {
-      "id": "ssh-02",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗨𝗞⧽⡷🇰🇭02",
-      "kind": "ssh",
-      "host": "uk.boostvpn.shop",
-      "port": 80,
-      "username": "boostvpnUK",
-      "password": "boostvpnUK",
-      "proxy": "khmetfonehk.duckdns.org:8880",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    },
-    {
-      "id": "ssh-03",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗦𝗚⧽⡷🇸🇬03",
-      "kind": "ssh",
-      "host": "sg.boostvpn.shop",
-      "port": 80,
-      "username": "boostvpnSg",
-      "password": "boostvpnSg",
-      "proxy": "127.0.0.1:8080",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    },
-    {
-      "id": "ssh-04",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗧𝗛⧽⡷🇰🇭04",
-      "kind": "ssh",
-      "host": "thailand4.boostvpn.shop",
-      "port": 80,
-      "username": "boostvpn4",
-      "password": "boostvpn4",
-      "proxy": "khmetfonehk.duckdns.org:8880",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    },
-    {
-      "id": "ssh-05",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗧𝗛⧽⡷🇰🇭05",
-      "kind": "ssh",
-      "host": "thailand5.boostvpn.shop",
-      "port": 80,
-      "username": "boostvpn5",
-      "password": "boostvpn5",
-      "proxy": "khmetfonehk.duckdns.org:8880",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    },
-    {
-      "id": "ssh-06",
-      "name": "⡷⧼𝗦𝗦𝗛 𝗠𝗘𝗧𝗙𝗢𝗡𝗘 𝗙𝗥𝗘𝗘 𝗧𝗛⧽⡷🇰🇭06",
-      "kind": "ssh",
-      "host": "thailand5.boostvpn.shop",
-      "port": 80,
-      "username": "boostvpn5",
-      "password": "boostvpn5",
-      "proxy": "khmetfonehk.duckdns.org:8880",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
-    }
-  ]
-}
-
+[
+{"name":"METFONE TH 01","cc":"TH","host":"kindssh1.kind-vpn.com","port":80,"username":"ytyt","password":"1289","remoteProxy":"khmetfonehk.duckdns.org:80","payload":"GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"},
+{"name":"METFONE UK 02","cc":"GB","host":"uk.boostvpn.shop","port":80,"username":"boostvpnUK","password":"boostvpnUK","remoteProxy":"khmetfonehk.duckdns.org:8880","payload":"GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"},
+{"name":"METFONE SG 03","cc":"SG","host":"sg.boostvpn.shop","port":80,"username":"boostvpnSg","password":"boostvpnSg","remoteProxy":"khmetfonehk.duckdns.org:8880","payload":"GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"},
+{"name":"METFONE TH 04","cc":"TH","host":"thailand4.boostvpn.shop","port":80,"username":"boostvpn4","password":"boostvpn4","remoteProxy":"khmetfonehk.duckdns.org:8880","payload":"GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"},
+{"name":"METFONE TH 05","cc":"TH","host":"thailand5.boostvpn.shop","port":80,"username":"boostvpn5","password":"boostvpn5","remoteProxy":"khmetfonehk.duckdns.org:8880","payload":"GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"}
+]
