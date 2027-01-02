@@ -48,5 +48,65 @@
     "password": "boostvpn5",
     "remoteProxy": "khmetfonehk.duckdns.org:8880",
     "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE TH 06",
+    "cc": "TH",
+    "host": "thailand6.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpn6",
+    "password": "boostvpn6",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE TH 07",
+    "cc": "TH",
+    "host": "thailand15.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpn15",
+    "password": "boostvpn15",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE TH 08",
+    "cc": "TH",
+    "host": "thailand16.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpn16",
+    "password": "boostvpn16",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE TH 09",
+    "cc": "TH",
+    "host": "thailand15.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpn15",
+    "password": "boostvpn15",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE CA 10",
+    "cc": "TH",
+    "host": "canada.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpnCA",
+    "password": "boostvpnCA",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
+  },
+  {
+    "name": "METFONE TH 11",
+    "cc": "TH",
+    "host": "sg.boostvpn.shop",
+    "port": 80,
+    "username": "boostvpnSg",
+    "password": "boostvpnSg",
+    "remoteProxy": "khmetfonehk.duckdns.org:8880",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: khmetfonehk.duckdns.org[crlf][crlf]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf][crlf]"
   }
 ]
